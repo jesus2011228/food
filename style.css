@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  background-color:#44d1fc;
+  font-family: Georgia, serif;
+  color: #ec0d0d;
+}
+#header {
+  background-color: #44d1fc;
+  text-align: center;
+  padding: 50px 20px;
+}
+#footer {
+  background-color: #44d1fc;
+  text-align: center;
+  padding: 40px 20px;
+  color: #ec0d0d;
+}
+.category {
+  padding: 50px 20px;
+}
