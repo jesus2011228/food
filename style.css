@@ -13,8 +13,9 @@ body {
   background-color: #44d1fc;
   text-align: center;
   padding: 40px 20px;
-  color: #ec0d0d;
+  color: hsl(0, 90%, 49%);
 }
 .category {
   padding: 50px 20px;
 }
+
